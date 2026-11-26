@@ -1,8 +1,0 @@
-## Interface:
-
-## Title: HitusUI
-## Author: hitusss
-## Version: 1.1.0
-## SavedVariables: HitusUIDB
-
-load.xml
