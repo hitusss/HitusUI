@@ -1,0 +1,10 @@
+## Interface: 120105, 16001
+## Title: HitusUI
+## IconTexture: Interface\AddOns\HitusUI\Media\Logo.tga
+## Notes: Installer UI for HitusUI.
+## Author: Hitusss
+## Version: 0.1.0
+
+embeds.xml
+Retail\!load.xml [AllowLoadGameType standard]
+Forever\!load.xml [AllowLoadGameType camelot]

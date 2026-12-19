@@ -1,0 +1,7 @@
+<Ui xmlns="http://www.blizzard.com/wow/ui/">
+  <Include file="..\Shared\!load.xml" />
+  <Script file="Installer\Data\CVars.lua" />
+  <Script file="Installer\Data\EditMode.lua" />
+  <Script file="Installer\Data\EllesmereUI.lua" />
+  <Script file="Installer\Installer.lua" />
+</Ui>

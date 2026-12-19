@@ -1,0 +1,21 @@
+<Ui xmlns="http://www.blizzard.com/wow/ui/">
+  <Script file="init.lua" />
+  <Script file="Installer\Installer.lua" />
+  <Script file="Installer\Theme.lua" />
+  <Script file="Installer\Profiles\CVars.lua" />
+  <Script file="Installer\Profiles\EditMode.lua" />
+  <Script file="Installer\Profiles\EllesmereUI.lua" />
+  <Script file="Installer\Components\Frame.lua" />
+  <Script file="Installer\Components\Button.lua" />
+  <Script file="Installer\Components\Label.lua" />
+  <Script file="Installer\Components\Logo.lua" />
+  <Script file="Installer\Components\Header.lua" />
+  <Script file="Installer\Components\Sidebar.lua" />
+  <Script file="Installer\Components\Footer.lua" />
+  <Script file="Installer\Components\Content.lua" />
+  <Script file="Installer\Steps\Welcome.lua" />
+  <Script file="Installer\Steps\CVars.lua" />
+  <Script file="Installer\Steps\EditMode.lua" />
+  <Script file="Installer\Steps\EllesmereUI.lua" />
+  <Script file="Installer\Steps\Complete.lua" />
+</Ui>
