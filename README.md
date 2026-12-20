@@ -12,6 +12,7 @@ HitusUI is a World of Warcraft addon with a setup wizard that lets you choose wh
 
 - `/hui install` opens the setup wizard.
 - `/hui clearbars` removes spells, macros, and other shortcuts from your regular action bar pages, including stance pages, after confirmation. Use it out of combat with an empty cursor. This cannot be undone.
+- `/hui leavechats` leaves all joined chat channels, including custom channels.
 
 ## License
 

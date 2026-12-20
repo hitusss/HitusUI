@@ -1,6 +1,7 @@
 <Ui xmlns="http://www.blizzard.com/wow/ui/">
   <Script file="init.lua" />
   <Script file="ActionBars.lua" />
+  <Script file="ChatChannels.lua" />
   <Script file="Commands.lua" />
   <Script file="Installer\Installer.lua" />
   <Script file="Installer\Theme.lua" />
